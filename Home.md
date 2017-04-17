@@ -8,3 +8,8 @@ ES 2015 a file is a module and a module is a file. Just create file and do some 
 
 But there are Angular module too. 
 
+## ES 2015 Modules
+# Person.ts
+`export class Person{
+
+}`
