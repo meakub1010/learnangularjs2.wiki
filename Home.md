@@ -10,6 +10,6 @@ But there are Angular module too.
 
 ## ES 2015 Modules
 # Person.ts
-`    export class Person{`
+`    export class Person{
     
-    `}`
+    }`
