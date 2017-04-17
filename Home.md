@@ -16,3 +16,12 @@ But there are Angular module too.
 `    export class Person{`
     
 `    }`
+
+1. Consider you created a file named Person.ts
+2. In that file export Person class then the file becomes a module.
+3. Now since the class is exported, we can import this class from any other module by importing it.
+
+"Person-list.ts"
+
+`    import { Person } from `
+`    './person'`
