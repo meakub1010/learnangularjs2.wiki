@@ -25,3 +25,5 @@ But there are Angular module too.
 
 `    import { Person } from `
 `    './person'`
+
+## Angular Modules
